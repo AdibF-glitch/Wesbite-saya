@@ -1,0 +1,126 @@
+*{
+	box-sizing: border-box;
+}
+body{
+	font-family: 'Segoe UI', Tahoma, sans-serif;
+	background-color: #D8C3A5;
+	color: #3D3935;
+	border: 20px solid #5B4033;
+	margin: 50px;
+	padding: 60px;
+	border-radius: 20px;
+}
+main{
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 32px 24px;
+	background-color: #FFFFFF;
+	border-radius: 10px;
+}
+h1,h2,h3{
+	color: #5B4033;
+}
+p,li{
+	line-height: 1.6;
+}
+img{
+	max-width: 100%;
+	height: auto;
+	display: block;
+}
+a{
+	color: #5B4033;
+}
+header{
+	background-color: #5B4033;
+	padding: 24px;
+}
+nav{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 12px;
+}
+nav a{
+	color: #F3EBDD;
+	text-decoration: none;
+	font-weight: bold;
+	padding: 6px 16px;
+	border-radius: 6px;
+}
+nav a.aktif{
+	background-color: #D6B779;
+	color: #3D3935;
+}
+.hero{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 15px;
+	justify-content: center;
+	margin-top: 16px;
+}
+.hero img{
+	width: 30%;
+	object-fit: cover;
+	border-radius: 8px;
+}
+.galeri{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 16px;
+}
+.kartu{
+	background-color: #FFFFFF;
+	padding: 20px;
+	border: 1px solid #D8C3A5;
+	border-radius: 10px;
+	text-align: center;
+}
+.kartu img{
+	width: 100%;
+	max-width: 400px;
+	height: 400px;
+	object-fit: cover;
+	border-radius: 5px;
+	margin: 0 auto 10px;
+}
+.kartu h3{
+	margin: 0 0 9px;
+}
+.kartu p{
+	margin: 0;
+}
+.info{
+	background-color: #F3EBDD;
+	border-left: 6px solid #5B4033;
+	border-radius: 6px;
+	padding: 16px 24px;
+	margin-top: 24px;
+}
+.info h3{
+	margin-top: 0;
+}
+
+footer{
+	background-color: #5B4033;
+	color: #F3EBDD;
+	text-align: center;
+	padding: 24px;
+}
+footer a{
+	color: #F3EBDD;
+	margin: 0 10px;
+}
+@media (max-width: 600px){
+	body{
+		margin: 10px;
+		padding: 10px;
+		border-width: 10px;
+	}
+	.hero img{
+		width: 100%;
+	}
+	.galeri{
+		grid-template-columns: 1fr;
+	}
+}
